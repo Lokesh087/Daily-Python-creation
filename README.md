@@ -51,6 +51,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 29 | [Orbit Spiral 29](Day-29-Orbit-Spiral-29/) | A colourful orbit spiral with Day 29 movement settings. |
 
+| 30 | [Layered Geometry 30](Day-30-Layered-Geometry-30/) | A layered polygon study with 3 sides and custom colours. |
+
 ## Run locally
 
 1. Install Python 3.
