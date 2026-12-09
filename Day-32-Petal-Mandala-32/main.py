@@ -1,0 +1,16 @@
+import turtle
+screen = turtle.Screen()
+screen.setup(650, 580)
+screen.bgcolor("#101827")
+screen.title("Petal Mandala 32")
+pen = turtle.Turtle()
+pen.speed(0)
+pen.pensize(2)
+pen.color("#7bdff2")
+for _ in range(24):
+    pen.circle(87, 60)
+    pen.left(120)
+    pen.circle(87, 60)
+    pen.left(15)
+pen.hideturtle()
+turtle.done()
