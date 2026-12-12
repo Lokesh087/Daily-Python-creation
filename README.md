@@ -61,6 +61,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 34 | [Layered Geometry 34](Day-34-Layered-Geometry-34/) | A layered polygon study with 7 sides and custom colours. |
 
+| 35 | [Rainbow Rosette 35](Day-35-Rainbow-Rosette-35/) | A rotating rosette built from 27 colourful loops. |
+
 ## Run locally
 
 1. Install Python 3.
