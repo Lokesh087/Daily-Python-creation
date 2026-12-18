@@ -71,6 +71,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 39 | [Rainbow Rosette 39](Day-39-Rainbow-Rosette-39/) | A rotating rosette built from 31 colourful loops. |
 
+| 40 | [Petal Mandala 40](Day-40-Petal-Mandala-40/) | A unique 19-petal mandala variation generated for Day 40. |
+
 ## Run locally
 
 1. Install Python 3.
