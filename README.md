@@ -81,6 +81,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 44 | [Petal Mandala 44](Day-44-Petal-Mandala-44/) | A unique 23-petal mandala variation generated for Day 44. |
 
+| 45 | [Orbit Spiral 45](Day-45-Orbit-Spiral-45/) | A colourful orbit spiral with Day 45 movement settings. |
+
 ## Run locally
 
 1. Install Python 3.
