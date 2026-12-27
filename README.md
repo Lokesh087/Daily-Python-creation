@@ -89,6 +89,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 48 | [Petal Mandala 48](Day-48-Petal-Mandala-48/) | A unique 27-petal mandala variation generated for Day 48. |
 
+| 49 | [Orbit Spiral 49](Day-49-Orbit-Spiral-49/) | A colourful orbit spiral with Day 49 movement settings. |
+
 ## Run locally
 
 1. Install Python 3.
