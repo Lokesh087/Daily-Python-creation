@@ -99,6 +99,8 @@ A public collection of small, creative Python projects — one experiment at a t
 
 | 53 | [Orbit Spiral 53](Day-53-Orbit-Spiral-53/) | A colourful orbit spiral with Day 53 movement settings. |
 
+| 54 | [Layered Geometry 54](Day-54-Layered-Geometry-54/) | A layered polygon study with 3 sides and custom colours. |
+
 ## Run locally
 
 1. Install Python 3.
